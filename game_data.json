@@ -1,0 +1,701 @@
+{
+  "generic_data": {
+    "ts": "{{timestamp}}",
+    "assets_url": "https://local.assets/",
+    "store": "https://local.store/"
+  },
+  "login_data": {
+    "user_id": "1234567",
+    "session_id": "local_session",
+    "ts": "{{timestamp}}",
+    "expire": 86400
+  },
+  "user_data": {},
+  "game_data": {
+    "config": {
+      "version": "3.2.4",
+      "render": {
+        "updown_sample_factor": 1
+      },
+      "game_resources": [
+        [
+          {
+            "type": "GOLD",
+            "localization_string_singular": "Gold",
+            "localization_string_plural": "Gold",
+            "prefab": "Coin",
+            "prefab_ui": "GUICoin",
+            "prefab_gacha": "ChestGold",
+            "icon_resource": "Coin_pool",
+            "ingame_localScale": 1.0,
+            "ingame_useLabelWhenCatch": true
+          },
+          {
+            "type": "GEMS",
+            "localization_string_singular": "Gem",
+            "localization_string_plural": "Gems",
+            "prefab": "Prefabs/Resources/Gems",
+            "prefab_ui": "gem_GUI",
+            "prefab_gacha": "Prefabs/Gacha/GemsReward",
+            "icon_resource": "Icons/icon_gems",
+            "ingame_localScale": 1.0,
+            "ingame_useLabelWhenCatch": true
+          }
+        ]
+      ],
+      "episodes": {
+        "1": [
+          {
+            "id": "1",
+            "name": "Episode 1",
+            "image": "episode_1_image",
+            "levels_id": "episode_1",
+            "nodemap_id": "nodemap_1",
+            "campaign_next": "",
+            "dragon_required": -1,
+            "dragon_unlocked": -1,
+            "dragon_unlocked_level": 1,
+            "unlocked_by_default": true,
+            "available": true,
+            "card_name": "episode_1_card",
+            "order": 0,
+            "defeat_boss_crystals": 6,
+            "show_cinematic_nodemap": true,
+            "is_visible": true,
+            "info_premium_episodes": [],
+            "game_modes_to_unlock": [],
+            "color_crystals": [255, 255, 255],
+            "reward": {
+              "type": "coins",
+              "amount": 100
+            },
+            "extra_reward": [],
+            "is_premium": false,
+            "cost_premium_episodes": []
+          }
+        ]
+      },
+      "episodes_levels": {
+          "1": {
+            "1": {
+              "lvl": 1,
+              "lvlRequirement": -1,
+              "lvlWorld": 1,
+              "lvlNext": 2,
+              "keys_required": 0,
+              "main_path": true,
+              "start_node": true,
+              "unlock_by_default": true,
+              "node": 1,
+              "name": "1",
+              "scene_name": "level_001",
+              "campaign_id": "episode_01",
+              "nodemap_element3d": [],
+              "learn_glide": false,
+              "learn_attack": true,
+              "time_limit": 0,
+              "time_limit_alert": 0,
+              "first_funnel": "",
+              "goal1": 0,
+              "goal2": 0,
+              "goal3": 0,
+              "goal_title": "",
+              "level_game_type": "NORMAL",
+              "inmortal": false,
+              "last_version_required": "0",
+              "music_track": "",
+              "in_danger_try_time": 0,
+              "min_failed_in_a_row": 0,
+              "requirements": { "stat": "NONE", "value": 0.0, "mandatory": false, "dragon": -1, "skill": "NONE" }
+            }
+          }
+        },
+      "levels_mp": [],
+      "micro_levels": [],
+      "rewards_microseries": {
+        "rewards_microseries": [],
+        "base_gold_amount_per_node": []
+      },
+      "dragon_skins": [],
+      "dragons": [
+        [
+          {
+            "id": 0,
+            "name": "Blaze",
+            "campaign_id": "1",
+            "available": true,
+            "shop_order": 0,
+            "bundle": "DragonFire",
+            "prefab_name": "PlayerDragonFireSmall",
+            "prefab_multiplayer_name": "PlayerDragonFireSmall",
+            "prefab_gui_name": "PlayerDragonFireSmallGUI",
+            "dragon_image": "fire_dragon_icon",
+            "special_attack_duration": 5.0,
+            "special_attack_cooldown": 10.0,
+            "elements": "",
+            "cost": {
+              "type": "coins",
+              "amount": 12
+            },
+            "max_level": 10,
+            "start_level": 1,
+            "skill": 0,
+            "skill_mp": "",
+            "skin_selected": 1,
+            "stat_gold": {
+              "base_bonus": 1.0,
+              "bonus_to_apply": 0.1,
+              "every_levels": 10,
+              "mp_factor": 1.0
+            },
+            "stat_attack_number": {
+              "base_bonus": 1.0,
+              "bonus_to_apply": 0.1,
+              "every_levels": 10,
+              "mp_factor": 1.0
+            },
+            "stat_booster_duration": {
+              "base_bonus": 1.0,
+              "bonus_to_apply": 0.1,
+              "every_levels": 10,
+              "mp_factor": 1.0
+            },
+            "stat_speed": {
+              "base_bonus": 1.0,
+              "bonus_to_apply": 0.1,
+              "every_levels": 10,
+              "mp_factor": 1.0
+            },
+            "coming_soon": false,
+            "special_attack_name": "Fire Breath",
+            "special_attack_icon": "fire_icon",
+            "special_attack_description": "Breathes fire",
+            "scale_2d": 1.0,
+            "special_skill": 1,
+            "base_stat": {
+              "life": 200,
+              "attack_dmg": 20.0
+            },
+            "stat_by_level": {
+              "health": 5.0,
+              "attack_dmg": 1.0
+            },
+            "stat_by_upgrade": {
+              "health": 2.0,
+              "attack_dmg": 0.5
+            },
+            "tier": 0,
+            "is_premium": false
+          }
+        ]
+      ],
+      "dragon_upgrade_cost": [],
+      "render_settings": [],
+      "global_settings": [
+        [
+          {
+            "name": "start_directly_to_episodes",
+            "value": "true"
+          },
+          {
+            "name": "infinite_lives_mode_enabled",
+            "value": "false"
+          },
+          {
+            "name": "first_session_tutorial",
+            "value": "1"
+          },
+          {
+            "name": "use_defeat_boss_feature",
+            "value": "true"
+          },
+          {
+            "name": "variability_gold_prize_free_gift",
+            "value": "0"
+          },
+          {
+            "name": "round_gold_prize",
+            "value": "5"
+          }
+        ]
+      ],
+      "global_backend": [
+        [
+          {
+            "name": "use_app_receipt",
+            "value": "false"
+          }
+        ]
+      ],
+      "global_social_score": [],
+      "globals_microseries": [
+        [
+          {
+            "name": "need_heart_to_play",
+            "value": "false"
+          }
+        ]
+      ],
+      "globals_enemy": [],
+      "globals_nodemap": [],
+      "multiplayer_settings": [],
+      "global_virality": [],
+      "tutorials": [],
+      "items": [],
+      "iap": [],
+      "goals": [],
+      "asset_bundles": [
+          [
+            {
+              "name": "level_001",
+              "prefix": "",
+              "parent": "",
+              "version": 1,
+              "package_version": 1,
+              "size": 127
+            },
+            { "name":"dp_1004_map_loop", "prefix":"", "parent":"", "version":1, "package_version":1, "size":127 },
+            { "name":"dp_1023_prize_music", "prefix":"", "parent":"", "version":1, "package_version":1, "size":127 },
+            
+            { "name":"dragon_fire_gui", "prefix":"", "parent":"", "version":1, "package_version":1, "size":254603 },
+            { "name":"fire_dragon_icon", "prefix":"", "parent":"", "version":1, "package_version":1, "size":8651 },
+            { "name":"DragonFire", "prefix":"", "parent":"", "version":1, "package_version":1, "size":546059 },
+            
+            { "name":"dragon_earth_gui", "prefix":"", "parent":"", "version":1, "package_version":1, "size":171881 },
+            { "name":"earth_dragon_icon", "prefix":"", "parent":"", "version":1, "package_version":1, "size":8451 },
+            { "name":"DragonEarth", "prefix":"", "parent":"", "version":1, "package_version":1, "size":367862 },
+            
+            { "name":"dragon_plant_gui", "prefix":"", "parent":"", "version":1, "package_version":1, "size":253316 },
+            { "name":"plant_dragon_icon", "prefix":"", "parent":"", "version":1, "package_version":1, "size":7150 },
+            { "name":"DragonPlant", "prefix":"", "parent":"", "version":1, "package_version":1, "size":522876 },
+            
+            { "name":"dragon_ice_cube_gui", "prefix":"", "parent":"", "version":1, "package_version":1, "size":190939 },
+            
+            { "name":"dragon_blizzard_gui", "prefix":"", "parent":"", "version":1, "package_version":1, "size":246798 }
+          ]
+      ],
+      "asset_bundles_config": [
+        [
+          {
+            "statics_int": "http://HOST.NAME.HERE/dragonland/api/v3/assets/",
+            "statics_prod_ios": "http://HOST.NAME.HERE/dragonland/api/v3/assets/",
+            "statics_prod_android": "http://HOST.NAME.HERE/dragonland/api/v3/assets/",
+            "expiration_delay": 86400
+          }
+        ]
+      ],
+      "notifications": [],
+      "multiplayer_ranking": [],
+      "multiplayer_booster_chances": [],
+      "tutorials_config": [
+          [
+            {
+              "id_config_tutorial": 0,
+              "id_root_tutorial": 0,
+              "type_tutorial": "FIRST_SESSION"
+            }
+          ]
+        ],
+      "popup_priority": [],
+      "tournament_categ": [],
+      "tournament_config": [],
+      "tournament_goals": [],
+      "multiplayer_bots_difficulty": [],
+      "dragon_special_skills": {
+		"1": [
+			{
+				"skill_id": 1,
+				"name": "Fire Breath",
+				"max_energy": 100,
+				"refill_rate_sec": 5,
+				"energy_cost": 50,
+				"damage": 150.5,
+				"stun_time": 2.0,
+				"icon_name": "flare_evolution"
+			}
+		]
+	  },
+      "dragon_experience": [
+        [
+          {
+            "name": "1",
+            "value": 1
+          },
+          {
+            "name": "2",
+            "value": 2
+          },
+          {
+            "name": "3",
+            "value": 3
+          },
+          {
+            "name": "4",
+            "value": 4
+          },
+          {
+            "name": "5",
+            "value": 5
+          },
+          {
+            "name": "6",
+            "value": 6
+          },
+          {
+            "name": "7",
+            "value": 7
+          },
+          {
+            "name": "8",
+            "value": 8
+          },
+          {
+            "name": "9",
+            "value": 9
+          },
+          {
+            "name": "10",
+            "value": 10
+          }
+        ]
+      ],
+      "dragon_stat_boost": [
+		[
+		  {
+			"level": 1,
+			"cost": {
+				"type": 0,
+				"value": 100
+			},
+			"percent": 15.0
+		  },
+		  {
+			"level": 2,
+			"cost": {
+				"type": 0,
+				"value": 200
+			},
+			"percent": 25.0
+		  },
+		  {
+			"level": 3,
+			"cost": {
+				"type": 0,
+				"value": 250
+			},
+			"percent": 35.0
+		  }
+		]
+	  ],
+      "gacha_global_config": [
+        [
+          {
+            "name": "free_gacha_reward_number",
+            "value": "1"
+          },
+          {
+            "name": "can_double_prize",
+            "value": "false"
+          },
+          {
+            "name": "autoopen_free_gacha",
+            "value": "false"
+          }
+        ]
+      ],
+      "gameplay_experience": [],
+      
+      "gacha_free_rewards": {
+          "pool_0": [
+            {
+              "id": 1,
+              "chance": 50.0,
+              "reward": { "g": 500 },
+              "premium": false,
+              "cost": 0
+            },
+            {
+              "id": 2,
+              "chance": 50.0,
+              "reward": { "c": 10 },
+              "premium": false,
+              "cost": 0
+            }
+          ],
+          "pool_1": [
+            {
+              "id": 3,
+              "chance": 100.0,
+              "reward": { "g": 1000 },
+              "premium": false,
+              "cost": 0
+            }
+          ]
+        },
+      
+      "gacha_first_try_rewards": [],
+      "gacha_list_of_rewards": {
+        "gacha_free_rewards": []
+      },
+      "gameplay_base_values": [],
+      "campaign_balancing": [],
+      "levels_spawned_resources": {
+        "episodes": [
+          {
+            "level_id": 1,
+            "resource_id": 101,
+            "resource": {
+              "g": 500
+            }
+          },
+          {
+            "level_id": 1,
+            "resource_id": 102,
+            "resource": {
+              "c": 50
+            }
+          },
+          {
+            "level_id": 2,
+            "resource_id": 201,
+            "resource": {
+              "booster": {
+                "type": 1,
+                "amount": 3
+              }
+            }
+          },
+          {
+            "level_id": 3,
+            "resource_id": 301,
+            "resource": {
+              "dragon": {
+                "type": 5,
+                "tier": 2
+              }
+            }
+          },
+          {
+            "level_id": 4,
+            "resource_id": 401,
+            "resource": {
+              "skin": {
+                "type": 10,
+                "tier": 3
+              }
+            }
+          },
+          {
+            "level_id": 5,
+            "resource_id": 501,
+            "resource": {
+              "rc": 100
+            }
+          },
+          {
+            "level_id": 6,
+            "resource_id": 601,
+            "resource": {
+              "rc": 200
+            }
+          }
+        ]
+      },
+      "reward_rooms": {
+        "episodes": []
+      },
+      "ingame_tips": [],
+      "game_modes": [  
+      [  
+        {
+            "id": 0,
+            "type": "EPISODE",
+            "show_in_lobby": true,
+            "coming_soon": false,
+            "order_in_lobby": 0,
+            "card": "card_capture_flag",
+            "has_game_state": true
+        },
+        {
+            "id": 1,
+            "type": "MULTIPLAYER",
+            "show_in_lobby": true,
+            "coming_soon": false,
+            "order_in_lobby": 1,
+            "card": "card_capture_flag",
+            "has_game_state": false
+        },
+        {
+            "id": 2,
+            "type": "LEGENDARY",
+            "show_in_lobby": true,
+            "coming_soon": false,
+            "order_in_lobby": 2,
+            "card": "card_capture_flag",
+            "has_game_state": false
+        }
+      ]  
+    ],
+      "dialogs_levels_bosses": {
+        "episodes": []
+      },
+      "cinematic_scenes": [],
+      "override_dragons_in_levels": [],
+      "update_nodes_next_version": [],
+      "dragons_evolution_config": [
+          [
+            {  
+              "tier": 1,  
+              "max_level": 10,  
+              "upgrade_time": 0,  
+              "upgrade_cost": 0  
+            },  
+            {  
+              "tier": 2,  
+              "max_level": 20,  
+              "upgrade_time": 3600,  
+              "upgrade_cost": 100  
+            },  
+            {  
+              "tier": 3,  
+              "max_level": 30,  
+              "upgrade_time": 7200,  
+              "upgrade_cost": 200  
+            }  
+          ]  
+        ],
+      "achievements": [],
+      "campaign_dynamic_balancing": [],
+      "video_ads_globals": [],
+      "wall_offer_globals": [],
+      "video_ads_gold_rewards": [],
+      "offer_data": [],
+      "progressive_invite": []
+    },
+    "user": {
+      "id": 12345,
+      "_userName": "DragonLandPlayer",
+      "_firstSession": "false",
+      "_currentLevelId": 0,
+      "_maxLevelReached": 0,
+      "_maxLevelCompleted": 0,
+      "_scoreCoins": 123,
+      "_scoreMP": 456,
+      "_lives": 5,
+      "_lifeLostTime": 0,
+      "_energy": 7,
+      "_energyLostTime": 0,
+      "_coins": 79000,
+      "_gems": 38000,
+      "_keys": 10,
+      "_currentDragonId": 0,
+      "_attackLearned": "true",
+      "_dragons": {
+        "0": {
+          "Id": 0,
+          "SelectedSkin": 0,
+          "OwnedSkins": [0, 1, 2],
+          "Experience": 30,
+          "Boost": 0,
+          "Level": 1,
+          "DragonEvolutionTier": 0,
+          "TimeToFinishEvolution": 0,
+          "Evolving": false
+        }
+      },
+      "_dragonskins": {
+        "0": {
+          "OwnedSkins": [1, 2, 3]
+        },
+        "1": {
+          "OwnedSkins": [1, 2]
+        },
+        "2": {
+          "OwnedSkins": [1]
+        }
+      },
+      "_dragonsUnlocked": [0, 1, 2],
+      "_versionNumber": 3.24,
+      "_items": [],
+      "_tutorials": [],
+      "_tutorialCompleted": [],
+      "_numberOfFailsInMaxLevel": 0,
+      "_lastRatedVersion": "3.2.4",
+      "_lastUnhappyVersion": "3.2.4",
+      "_lastRateTime": 0,
+      "_lastUpgradeTime": 0,
+      "_redCrystals": 23,
+      "_blueCrystals": 24,
+      "_softGatchaGivenTS": 0,
+      "_viralGatchaGivenTS": 0,
+      "_viralGatchaAvailable": "false",
+      "_cinematicByEpisode": [],
+      "GameModes": {
+        "EPISODE": {
+          "Status": 1,
+          "StatusChanged": false
+        },
+        "MULTIPLAYER": {
+          "Status": 1,
+          "StatusChanged": true
+        }
+      },
+      "Episodes": {
+        "1": {
+          "CurrentLevel": 1,
+          "MaxLevel": 8,
+          "CompletedLevel": 4,
+          "CompletedLevelAnimation": false,
+          "Status": 1,
+          "StatusChanged": false,
+          "Levels": {
+            "1": {
+                "Status": 1,
+                "_typeLevelComplete": 1,
+                "_keysSpend": false,
+                "_itemsPicked": {}
+            },
+            "2": {
+              "Status": 1
+            },
+            "3": {
+              "Status": 1
+            },
+            "4": {
+              "Status": 1
+            }
+          },
+          "BossUnlocked": true
+        },
+        "2": {
+          "CurrentLevel": 1,
+          "MaxLevel": 1,
+          "CompletedLevel": -1,
+          "CompletedLevelAnimation": false,
+          "Status": 0,
+          "StatusChanged": false,
+          "Levels": {
+            "10": {
+              "Status": 1
+            },
+            "11": {
+              "Status": 0
+            }
+          },
+          "BossUnlocked": false
+        }
+      },
+      "_microSeriesMaxCoins": 100,
+      "_microSeriesMaxCoinsPerSession": 100,
+      "_microSeriesStartTimeStamp": 0,
+      "_microSeriesWayPoints": [],
+      "_microSeriesPlayed": "false",
+      "_microSeriesReviveShareAvailable": "false",
+      "_givenFacebookGift": "false",
+      "_videoAds": [],
+      "StartOfferTS": 0,
+      "OfferPayedTS": 0,
+      "_microSerieAccumulativeReward": "false"
+    }
+  }
+}
